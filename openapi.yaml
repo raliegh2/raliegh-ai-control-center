@@ -6,7 +6,7 @@ info:
     Creates Codex issues and manages temporary, approved repository workspaces.
     File edits replace complete files; arbitrary shell commands are not accepted.
 servers:
-  - url: https://YOUR-BRIDGE-SERVICE.onrender.com
+  - url: https://raliegh-ai-control-center.onrender.com
 
 security:
   - ApiKeyAuth: []

@@ -61,6 +61,18 @@ const PROJECTS = {
     owner: GITHUB_OWNER,
     repo: "demoralieghrepair",
   },
+  "ddos-detect": {
+    owner: GITHUB_OWNER,
+    repo: "ddos-detect",
+  },
+  "northstar-agent-studio": {
+    owner: GITHUB_OWNER,
+    repo: "northstar-agent-studio",
+  },
+  webaudit: {
+    owner: GITHUB_OWNER,
+    repo: "webaudit",
+  },
 };
 
 const ALLOWED_PROJECT_SCRIPTS = new Set([
